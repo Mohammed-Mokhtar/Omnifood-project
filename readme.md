@@ -24,4 +24,24 @@ Instead of using external libraries, I built a custom design system from scratch
 
 ### 3. Mobile-First Responsive Design (RWD)
 This project is fully responsive and optimized for every screen size using custom media queries (found in `queries.css`):
-* **Breakpoints:** Specifically tuned for Desktop (1344px+
+* **Breakpoints:** Specifically tuned for Desktop (1344px+), Landscape Tablets (1200px), Portrait Tablets (944px), and Mobile (704px and below).
+* **Adaptive Components:** The 3-column meal grid automatically collapses to 2-columns on tablets and 1-column on mobile to preserve readability.
+* **Custom Mobile Navigation:** A full-screen overlay menu triggered by a custom-coded hamburger icon with smooth CSS transitions.
+
+### 4. Performance & Modern Standards
+* **SEO Optimized:** Used semantic HTML5 tags (`<header>`, `<main>`, `<section>`, `<address>`) for better accessibility and search engine ranking.
+* **PWA Ready:** Includes a `manifest.webmanifest` file and Apple-specific icons for high-resolution rendering on mobile home screens.
+* **Visual Assets:** Leveraged WebP-optimized images and integrated Ionicons via modern ES modules.
+
+---
+
+## 📂 Project Structure
+
+```text
+├── css/
+│   ├── general.css   # Typography, Colors, and Reusable Components
+│   ├── style.css     # Section-specific page layouts
+│   └── queries.css   # All Media Queries (Responsive Logic)
+├── img/              # Optimized high-resolution photography
+├── index.html        # Semantic HTML5 content structure
+└── manifest.webmanifest # PWA configuration for mobile integration
