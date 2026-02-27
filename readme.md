@@ -1,56 +1,27 @@
-# Omnifood — Never Cook Again
+# Omnifood — AI-Powered Food Subscription
 
-Omnifood is a technology-focused healthy food subscription service that uses an AI-centric approach to provide personalized weekly meal plans. The platform is designed for busy individuals who want to maintain a healthy diet without the time commitment of cooking.
+Omnifood is a premium, high-performance landing page for a fictional AI-driven meal service. This project serves as a comprehensive demonstration of modern CSS architecture, responsive design principles, and a deep understanding of the front-end box model—built entirely without heavy UI frameworks to showcase raw technical proficiency.
 
-## Table of Contents
+## 🔗 Live Demo
+**[View Live Project Here](https://omnifood-mokhtar.netlify.app/)**
 
-* [Overview](https://www.google.com/search?q=%23overview)
-* [Key Features](https://www.google.com/search?q=%23key-features)
-* [How it Works](https://www.google.com/search?q=%23how-it-works)
-* [Pricing Plans](https://www.google.com/search?q=%23pricing-plans)
-* [Technologies Used](https://www.google.com/search?q=%23technologies-used)
-* [Technical Implementation](https://www.google.com/search?q=%23technical-implementation)
+---
 
-## Overview
+## 🛠️ Technical Deep Dive
 
-Omnifood creates custom meal plans tailored to personal tastes and nutritional needs, delivering healthy meals to users every single day. The service has delivered over 250,000 meals in the last year and works with various dietary requirements including Vegan, Keto, and Gluten-free.
+This project was engineered with a focus on **clean code**, **maintainability**, and **performance**. Key technical implementations include:
 
-## Key Features
+### 1. Advanced CSS Layout Systems
+* **CSS Grid (2D Layouts):** Implemented for complex structural grids like the 12-image photo gallery, the feature cards, and the asymmetrical "How it Works" section. Used `grid-template-columns: repeat(3, 1fr)` and various span techniques for alignment.
+* **Flexbox (1D Layouts):** Used for navigation bars, pricing headers, and icon-text alignments where precise spacing and centering were required.
+* **Sticky Positioning:** Engineered a performant sticky navigation bar that stays in view during scroll, enhancing user experience.
 
-* **365-Day Coverage**: Subscriptions cover every day of the year, including major holidays.
-* **Local and Organic**: Meals are prepared by professional chefs using only local, fresh, and organic ingredients.
-* **Sustainability**: Partners use reusable containers for all meal deliveries to ensure zero waste.
-* **Flexibility**: Users can pause their subscription at any time, such as during vacations, and receive refunds for unused days.
-* **AI Personalization**: An AI algorithm selects from over 5,000 recipes based on user preferences.
+### 2. Custom Design System
+Instead of using external libraries, I built a custom design system from scratch (documented in `general.css`):
+* **Fluid Typography:** Scaled the root font size to a percentage of 16px to allow for easier `rem` unit calculations and responsive scaling.
+* **Color Architecture:** Used a primary brand color (`#e67e22`) with a calculated system of tints and shades to maintain visual hierarchy.
+* **Spacing Scale:** Implemented a mathematical spacing system (2px to 128px) to ensure consistent rhythm across the entire UI.
 
-## How it Works
-
-The service operates in three simple steps:
-
-1. **Preferences**: Users tell the AI what they like and dislike to create a 100% personalized weekly plan.
-2. **Approval**: Once per week, users approve the generated plan, with the option to swap meals or ingredients.
-3. **Delivery**: Chefs cook the meals daily, and they are delivered at a time and location convenient for the user.
-
-## Pricing Plans
-
-Omnifood offers two subscription tiers:
-
-* **Starter ($399/month)**: Includes 1 meal per day, free delivery, and ordering between 11 AM and 9 PM.
-* **Complete ($649/month)**: Includes 2 meals per day, 24/7 ordering, free delivery, and access to the latest recipes.
-
-## Technologies Used
-
-* **HTML5**: Semantic structure for the landing page.
-* **CSS3**: Custom styling using a modern grid system and responsive design queries.
-* **JavaScript**: Custom functionality for navigation and interactivity.
-* **IonIcons**: Vector icons used throughout the interface.
-* **Google Fonts**: Integration of the Rubik font family.
-
-## Technical Implementation
-
-The project includes several advanced front-end features:
-
-* **Sticky Navigation**: A navigation bar that attaches to the top of the viewport once the hero section is scrolled past, implemented via the Intersection Observer API.
-* **Smooth Scrolling**: JavaScript-powered smooth scroll behavior for all internal navigation links.
-* **Mobile Responsiveness**: A dedicated mobile navigation system with a toggle menu.
-* **Browser Compatibility**: A custom script to ensure Flexbox gap property support in older versions of Safari.
+### 3. Mobile-First Responsive Design (RWD)
+This project is fully responsive and optimized for every screen size using custom media queries (found in `queries.css`):
+* **Breakpoints:** Specifically tuned for Desktop (1344px+
